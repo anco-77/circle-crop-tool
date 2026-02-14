@@ -1,0 +1,17 @@
+{
+  "name": "circle-crop-tool",
+  "version": "1.0.0",
+  "description": "画像を完全な円形にトリミングするツール",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "keywords": ["image", "crop", "circle", "sharp"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "sharp": "^0.33.0",
+    "yargs": "^17.7.2"
+  }
+}
